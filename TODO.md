@@ -27,4 +27,4 @@
 - [x] Tambahkan tiga feature test persyaratan.
 - [x] Tambahkan endpoint dan halaman daftar API.
 - [x] Tambahkan panduan setup dan perintah pengembangan ke README.
-- [ ] Tentukan lisensi proyek.
+- [x] Tetapkan lisensi proyek MIT dan dokumentasikan di `LICENSE` serta README.

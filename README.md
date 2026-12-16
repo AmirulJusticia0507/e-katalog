@@ -170,3 +170,7 @@ tests/Feature/                  # tes fitur peralatan
 - API hanya satu endpoint baca (`GET /api/equipment`) dan memakai sesi, belum memakai token API.
 - Kategori belum memiliki halaman CRUD; data kategori berasal dari seeder.
 - Data contoh bawaan seeder hanya untuk demonstrasi.
+
+## Lisensi
+
+Proyek E-Katalog menggunakan lisensi MIT. Lihat file [LICENSE](LICENSE). Lisensi dependency pihak ketiga tetap mengikuti ketentuan masing-masing proyek.
