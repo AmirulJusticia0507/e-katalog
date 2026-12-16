@@ -24,6 +24,7 @@
 _ide_helper.php
 /.github/modernize
 /e-katalog-laporan.pdf
+/e-katalog-demo.mp4
 /bootstrap/cache/*.php
 !bootstrap/cache/.gitignore
 Homestead.json
